@@ -1,0 +1,5 @@
+datasets>=2.19.0
+faiss-cpu>=1.7.4
+sentence-transformers>=3.0.0
+torch>=2.1.0
+transformers>=4.40.0
